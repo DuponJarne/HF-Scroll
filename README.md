@@ -1,23 +1,29 @@
 # HF-Scroll
 
-Een Chrome-extensie om **handsfree** te scrollen op elke webpagina met gezichts- of hoofdgebaren via je webcam — 100% lokaal in je browser met MediaPipe Face Landmarker.
+Chrome extensie om handsfree te scrollen op webpagina's via je webcam. Alles draait lokaal in je browser met MediaPipe Face Landmarker.
 
-Gemaakt door **Jarne Dupon**.
+Gemaakt door Jarne Dupon.
+
+## Waarom ik dit gemaakt heb
+
+Als ik gitaar speel gebruik ik vaak Ultimate Guitar voor akkoorden. Elke keer ik onderaan de pagina kwam moest ik even stoppen met spelen om te scrollen, wat irritant was omdat het nummer dan telkens onderbroken werd.
+
+Daarom heb ik dit gemaakt zodat ik gewoon kan scrollen zonder mijn muis of toetsenbord aan te raken. Het werkt op elke website, niet enkel op Ultimate Guitar.
 
 ## Gebaren
 
-- **Wenkbrauw** — trek je wenkbrauwen kort op om omlaag te scrollen
-- **Hoofd** — kantel je hoofd kort naar rechts (omlaag) of naar links (omhoog)
-- **Knipoog** — knipoog met je rechteroog (omlaag) of linkeroog (omhoog); gewoon knipperen triggert niet
+* **Wenkbrauw**: wenkbrauwen kort optrekken om naar beneden te scrollen
+* **Hoofd**: hoofd kort naar rechts kantelen (omlaag) of naar links (omhoog)
+* **Knipoog**: knipogen met rechts (omlaag) of links (omhoog). Gewoon knipperen triggert niet
 
 ## Installeren in Chrome
 
-1. Download of clone deze repository.
-2. Open `chrome://extensions` in Google Chrome.
-3. Zet rechtsboven **Ontwikkelaarsmodus** (*Developer mode*) aan.
-4. Klik op **Uitgepakte extensie laden** (*Load unpacked*) en kies deze projectmap.
-5. Open een webpagina, klik op het **HF-Scroll**-icoon in je Chrome-balk en klik op **Start camera**.
+1. Download of clone deze repo.
+2. Ga naar `chrome://extensions` in Chrome.
+3. Zet rechtsboven **Ontwikkelaarsmodus** (Developer mode) aan.
+4. Klik op **Uitgepakte extensie laden** (Load unpacked) en kies deze map.
+5. Open een website, klik op het HF-Scroll icoon en klik op **Start camera**.
 
 ## Privacy
 
-Alle beeldverwerking gebeurt volledig lokaal in je browser via WebAssembly (MediaPipe). Er worden geen camerabeelden of gegevens verstuurd.
+Alles wordt lokaal op je pc verwerkt via WebAssembly (MediaPipe). Er wordt geen enkel camerabeeld doorgestuurd.
