@@ -1,8 +1,6 @@
 # HF-Scroll
 
-Chrome extensie om handsfree te scrollen op webpagina's via je webcam. Alles draait lokaal in je browser met MediaPipe Face Landmarker.
-
-Gemaakt door Jarne Dupon.
+Chrome extensie om handsfree te scrollen op paginas via webcam.
 
 ## Waarom ik dit gemaakt heb
 
