@@ -1,5 +1,4 @@
-# HF-Scroll
-Handsfree - Scroll
+# Handsfree-Scroll
 Chrome extensie om handsfree te scrollen op paginas via webcam.
 
 ## Waarom ik dit gemaakt heb
