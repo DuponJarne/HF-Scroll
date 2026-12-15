@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HF-Scroll — Cameratoestemming</title>
+  <style>
+    :root {
+      --bg: #111110;
+      --surface: #191917;
+      --border: rgba(255, 250, 240, 0.1);
+      --text: #f5f3ee;
+      --muted: #a8a298;
+      --accent: #f59e0b;
+      --accent-hover: #fbbf24;
+      --accent-ink: #1c1304;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { color-scheme: dark; }
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;
+      padding: 24px;
+      -webkit-font-smoothing: antialiased;
+    }
+    .panel {
+      max-width: 440px;
+      width: 100%;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+    }
+    .heading-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .heading-icon {
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+    h1 {
+      font-size: 17px;
+      font-weight: 650;
+      letter-spacing: -0.015em;
+    }
+    p {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 18px;
+      line-height: 1.5;
+    }
+    .status {
+      font-size: 13px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      background: #111110;
+      border: 1px solid var(--border);
+      color: var(--text);
+      margin-bottom: 16px;
+      line-height: 1.45;
+    }
+    .status.ok {
+      color: #6ee7b7;
+      border-color: rgba(52, 211, 153, 0.35);
+      background: rgba(52, 211, 153, 0.12);
+    }
+    .status.err {
+      color: #fecaca;
+      border-color: rgba(248, 113, 113, 0.35);
+      background: rgba(248, 113, 113, 0.12);
+    }
+    button {
+      border: none;
+      border-radius: 8px;
+      padding: 10px 16px;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      background: var(--accent);
+      color: var(--accent-ink);
+      cursor: pointer;
+      transition: background 150ms ease;
+    }
+    button:hover { background: var(--accent-hover); }
+    button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  </style>
+</head>
+<body>
+  <main class="panel">
+    <div class="heading-row">
+      <svg class="heading-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z" />
+        <circle cx="12" cy="13" r="3" />
+      </svg>
+      <h1>Cameratoestemming voor HF-Scroll</h1>
+    </div>
+    <p>
+      Chrome staat het toestemmingsvenster voor de webcam niet toe in de zijbalk,
+      daarom vragen we dit éénmalig via dit tabblad.
+    </p>
+    <div id="status" class="status" role="status" aria-live="polite">Toestemming aanvragen...</div>
+    <button id="retryBtn" type="button">Toestemming opnieuw vragen</button>
+  </main>
+  <script src="permission.js"></script>
+</body>
+</html>
