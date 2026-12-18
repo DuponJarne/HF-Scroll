@@ -7,10 +7,10 @@
   --border-strong: rgba(255, 250, 240, 0.16);
   --text: #f5f3ee;
   --text-secondary: #a8a298;
-  --accent: #f59e0b;
-  --accent-hover: #fbbf24;
-  --accent-soft: rgba(245, 158, 11, 0.14);
-  --accent-ink: #1c1304;
+  --accent: #045b43;
+  --accent-hover: #067355;
+  --accent-soft: rgba(4, 91, 67, 0.18);
+  --accent-ink: #f5f3ee;
   --success: #34d399;
   --success-soft: rgba(52, 211, 153, 0.14);
   --danger: #f87171;
@@ -109,7 +109,7 @@ input:focus-visible {
   place-items: center;
   background: var(--accent-soft);
   color: var(--accent);
-  border: 1px solid rgba(245, 158, 11, 0.28);
+  border: 1px solid rgba(4, 91, 67, 0.45);
   flex-shrink: 0;
 }
 
@@ -150,9 +150,9 @@ input:focus-visible {
 }
 
 .status-loading {
-  color: var(--accent);
+  color: #34d399;
   background: var(--accent-soft);
-  border-color: rgba(245, 158, 11, 0.32);
+  border-color: rgba(4, 91, 67, 0.5);
 }
 
 .status-active {
@@ -441,7 +441,7 @@ video {
 .seg-btn[aria-checked='true'] {
   background: var(--surface-raised);
   color: var(--text);
-  border-color: rgba(245, 158, 11, 0.42);
+  border-color: rgba(4, 91, 67, 0.65);
 }
 
 .seg-btn[aria-checked='true'] svg {
